@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data y modelos (archivos grandes)
+data/clothes/
+models/*.keras
+models/*.pkl
+models/*.h5
+models/plots/
+
+# Archivos temporales
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
